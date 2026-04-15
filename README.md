@@ -9,29 +9,15 @@ Full-Stack Developer (MERN) 🚀 and Software Developer Intern 🌍, passionate 
 
 ## 🛠️ Tech Stack
 
-Languages JavaScript • Python • C • C++ • Frontend React.js • Next.js • HTML5 • CSS3 • TailwindCSS Backend Node.js • Express.js • FastAPI • Flask Database MongoDB • MySQL Cloud & Tools Git • GitHub • Postman • Vercel • AWS • Google Cloud
+Languages JavaScript • Python • C • C++ • Frontend React.js • Next.js • HTML5 • CSS3 • TailwindCSS Backend Node.js • Express.js • FastAPI • Flask Database MongoDB • MySQL Cloud & Tools Git • GitHub • Postman • Vercel • AWS • Google Cloud  NLP Deep Learning Machine PyTorch Learning Git & GitHub  Docker REST APIs Linux
 
-**AI / ML**
-- PyTorch
-- Scikit-learn
-- Hugging Face Transformers
-- NLP
-- Deep Learning
-- Machine Learning
+## Featured Projects
 
-**AI Tools**
-- LangChain
-- Vector Databases
-- RAG Pipelines
-- OpenAI APIs
+Image-gallery-project, Event-dashboard , Track-and-Treat , Ai-resume-analyzer, Photo-gallery-react, Full-stack cloud storage application built using React, Node.js, and MongoDB, Features: Secure file upload and management 
 
-**Tools & Technologies**
-- Git & GitHub
-- Docker
-- REST APIs
-- Linux
+## Certifications & Achievements
 
----
+Winner at HackIndia 2026 (KCC) for creating a scalable AI agent application, Deloitte – Technology Job Simulation, The Complete Full-Stack Web Development Bootcamp – Udemy
 
 ## 📊 GitHub Stats
 
