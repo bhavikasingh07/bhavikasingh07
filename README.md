@@ -1,23 +1,15 @@
 # Hi, I'm Bhavika 👋
 
-AI Engineering undergraduate passionate about building **intelligent systems using Machine Learning and Large Language Models**.  
-Interested in **transformer architectures, RAG systems, and scalable AI deployment**.
+Full-Stack Developer (MERN) 🚀 and Software Developer Intern 🌍, passionate about building scalable, high-performance web applications using React, Node.js, and MongoDB. I focus on writing clean, efficient code while creating impactful and user-friendly digital experiences 💻
 
 ---
 
 ## 🚀 About Me
-- 🎓 AI Engineering Undergraduate
-- 🤖 Exploring **LLMs, NLP, and AI Agents**
-- 🧠 Building **Machine Learning pipelines and intelligent applications**
-- 📚 Currently learning **advanced transformer architectures and scalable AI systems**
-- 🌱 Interested in **AI research and real-world AI applications**
+🎓 B.Tech in Computer Science Engineering, with a strong passion for full-stack development, cloud platforms, and AI/ML. Currently focused on building modern web applications and scalable backend systems, while exploring technologies like Next.js, Generative AI, and advanced backend architectures. Equipped with solid fundamentals in DSA, OOPs, DBMS, and Operating Systems, and always open to collaborating on web development and open-source projects 🤝
 
 ## 🛠️ Tech Stack
 
-**Languages**
-- Python
-- SQL
-- JavaScript
+Languages JavaScript • Python • C • C++ • Frontend React.js • Next.js • HTML5 • CSS3 • TailwindCSS Backend Node.js • Express.js • FastAPI • Flask Database MongoDB • MySQL Cloud & Tools Git • GitHub • Postman • Vercel • AWS • Google Cloud
 
 **AI / ML**
 - PyTorch
